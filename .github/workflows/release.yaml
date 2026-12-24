@@ -32,7 +32,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: scop/common/force-color@08f8a44771add9537499e9325dca0fe1479c2480 # main
+      - uses: scop/common/force-color@91b6661148f01cc529a13394e7ce66e793330438 # main
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
         with:
           persist-credentials: false
